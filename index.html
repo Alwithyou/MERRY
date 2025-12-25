@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<audio id="bellSound"
+       src="audio/jiggle.mp3"
+       preload="auto"
+       loop></audio>
+<body>
+
+    <!-- Ribbon Ornament -->
+    <div class="ribbon-wrapper">
+        <svg class="ribbon-svg" viewBox="0 0 1000 140" preserveAspectRatio="none">
+            <!-- Ribbon curve -->
+            <path id="ribbonPath"
+                d="M0,40 Q500,120 1000,40"
+                fill="none"
+                stroke="#b11226"
+                stroke-width="6"
+                stroke-linecap="round"/>
+
+            <!-- Highlight -->
+            <path
+                d="M0,38 Q500,112 1000,38"
+                fill="none"
+                stroke="rgba(255,255,255,0.4)"
+                stroke-width="2"/>
+        </svg>
+
+        <img src="IMG/leaf.png" class="pine pine-left" alt="">
+        <img src="IMG/leaf.png" class="pine pine-right" alt="">
+
+        <!-- Bow (pita kupu-kupu) -->
+        <div class="bow">
+            <div class="bow-left"></div>
+            <div class="bow-center"></div>
+            <div class="bow-right"></div>
+            <div class="bow-tail left"></div>
+            <div class="bow-tail right"></div>
+        </div>
+
+        <!-- Ornaments -->
+        <img src="IMG/bells.png" class="ornament bell">
+        <img src="IMG/bells.png" class="ornament light">
+        <!-- Ball Ornament -->
+
+        <div class="ball-ornament ball-left">
+            <img src="IMG/ball.png" alt="Ball Ornament">
+        </div>
+
+        <div class="ball-ornament ball-right">
+            <img src="IMG/ball.png" alt="Ball Ornament">
+        </div>
+
+    </div>
+
+    <div class="container split-layout">
+        <div class="text-content">
+            <h1>Merry Christmas</h1>
+            <p>
+                Semoga Natal ini membawau kebahagian<br>
+                untuk bb dan keluarga ✨
+            </p>
+        </div>
+
+        <div class="image-content">
+            <img src="IMG/fotobb1.jpg" alt="Christmas Decoration" class="text-image">
+        </div>
+    </div>
+
+
+    <div class="snow-left"></div>
+    <div class="snow-right"></div>
+
+    <img src="IMG/snowman1.png" class="corner-image">
+    <img src="IMG/pines.png" class="corner-image-left">
+
+    <script src="script.js"></script>
+</body>
+</html>
